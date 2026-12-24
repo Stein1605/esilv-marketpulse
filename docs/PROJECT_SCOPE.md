@@ -8,10 +8,10 @@ Groupe IF1, équipe Pro Trader · Dépôt : https://github.com/Stein1605/esilv-m
 
 | Membre | Rôle | Relit les PR de |
 |---|---|---|
-| Julien | Données | Yassine |
+| Julien | Données | Othmane |
 | Stein | Analytics financiers | Julien |
-| Othmane | Dashboard Dash | Stein |
-| Yassine | CI, intégration, reproductibilité | Othmane |
+| Othmane | Dashboard Dash | Yassine |
+| Yassine | CI, intégration, reproductibilité | Stein |
 
 Référent d'équipe : à désigner. Intervenant : à compléter.
 
